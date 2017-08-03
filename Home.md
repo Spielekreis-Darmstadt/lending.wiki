@@ -18,10 +18,7 @@ Afterwards the installation of the your development environment depends on your 
 2) In addition you'll need to install an additional plugin via a download source (`Help -> Install New Software`):
    - http://alchim31.free.fr/m2e-scala/update-site
 
-3) On another note you'll also need to add `project-lombok` to your eclipse installation.
-   To add project lombok to your eclipse installation please visit https://projectlombok.org/download.html and download the newest version of project lombok. Next please execute the downloaded file and specify your eclipse folder in the displayed dialog.
-
-4) Next you'll need to import the lending project in eclipse. 
+3) Next you'll need to import the lending project in eclipse. 
    This can be done by selecting `File -> Import ...`. In the opened dialog you'll need to select `Maven -> Existing Maven Projects`. 
    There, please select your cloned git repository. After importing the lending project and its child projects you'll be asked to add the two build-helper plugins: `build-helper-maven-plugin:x.x.x:add-source` and `build-helper-maven-plugin:x.x.x:add-test-source`.
 

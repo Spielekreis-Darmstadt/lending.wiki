@@ -29,7 +29,7 @@ Afterwards the installation of the your development environment depends on your 
 To run the tests right click on the lending parent project and select `Run as -> Maven test`
 
 #### Build the jar and ejb/war/ear archives
-To build the jar client and the server war and ear archives right click on the lending parent project and select `Run as -> Maven build`, where you'll need to set `clear package` as the goal.
+To build the jar client and the server war and ear archives right click on the lending parent project and select `Run as -> Maven build`, where you'll need to set `clean package` as the goal.
 
 ### IntelliJ
 In IntelliJ you can import the lending project by selecting `File -> Open`. In the then opened dialog you need to select the cloned lending repository folder and press ok.
